@@ -10,6 +10,12 @@
 | AI security testing | LLM apps, RAG pipelines, agents, MCP tools |
 | App development | React Native, Expo, Firebase |
 
+### 🚀 Featured projects
+
+| Project | Description |
+|---|---|
+| [AI Security Testing Checklist](https://github.com/Bhavijith-v/ai-security-testing-checklist) | LLM, RAG, agent and MCP test cases mapped to the OWASP LLM Top 10 (2025) |
+
 ### 🏅 Certifications
 
 Microsoft AI-900 · Microsoft DP-900 · Claude Certified (Associate & Developer)
