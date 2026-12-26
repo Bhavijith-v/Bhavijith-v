@@ -20,7 +20,7 @@ Burp Suite · Nmap · Garak · Kali Linux · Python · JavaScript · TypeScript 
 
 ### 📚 Learning in public
 
-[OSCP notes](https://github.com/Bhavijith-v/OSCP_COMPLETE_NOTES) · [Cyber security tutorial](https://github.com/Bhavijith-v/Cyber-security-complete-tutorial)
+[OSCP notes](https://github.com/Bhavijith-v/OSCP_COMPLETE_NOTES)
 
 ### 📫 Connect
 
