@@ -18,10 +18,6 @@ Microsoft AI-900 · Microsoft DP-900 · Claude Certified (Associate & Developer)
 
 Burp Suite · Nmap · Garak · Kali Linux · Python · JavaScript · TypeScript · Firebase
 
-### 📚 Learning in public
-
-[OSCP notes](https://github.com/Bhavijith-v/OSCP_COMPLETE_NOTES)
-
 ### 📫 Connect
 
 [LinkedIn](https://linkedin.com/in/bhavijith--v)
